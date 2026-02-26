@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chương 5 | Bình Minh Sau Một Người</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600&family=Playfair+Display:ital,wght@0,500;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-orange: #ff8c00;
+            --deep-orange: #d35400;
+            --bg-dark: #050505;
+            --text-muted: rgba(255, 255, 255, 0.6);
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: #d1d1d1;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 2.2;
+            overflow-x: hidden;
+        }
+
+        .sun-glow {
+            position: fixed;
+            top: -10vh;
+            right: -10vw;
+            width: 70vw;
+            height: 70vw;
+            background: radial-gradient(circle, rgba(211, 84, 0, 0.08) 0%, transparent 70%);
+            z-index: -1;
+            filter: blur(100px);
+            pointer-events: none;
+        }
+
+        .chapter-container {
+            max-width: 700px;
+            margin: 120px auto;
+            padding: 0 25px;
+            position: relative;
+        }
+
+        .chapter-header {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .chapter-meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--deep-orange);
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            color: #fff;
+            line-height: 1.4;
+            font-weight: 500;
+        }
+
+        .divider {
+            width: 40px;
+            height: 2px;
+            background: var(--deep-orange);
+            margin: 40px auto;
+        }
+
+        .chapter-content {
+            font-size: 1.05rem;
+            font-weight: 300;
+        }
+
+        .text-block {
+            margin-bottom: 4rem;
+        }
+
+        p { margin-bottom: 0.8rem; }
+
+        /* Khối "Cơn tức" nhấn mạnh */
+        .anger-box {
+            margin: 60px 0;
+            padding: 40px;
+            background: rgba(211, 84, 0, 0.04);
+            border-left: 4px solid var(--deep-orange);
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.15rem;
+            color: #fff;
+            line-height: 1.8;
+        }
+
+        .highlight-anger {
+            color: var(--primary-orange);
+            font-weight: 600;
+            border-bottom: 1px solid rgba(211, 84, 0, 0.3);
+        }
+
+        /* Câu hỏi thức tỉnh */
+        .wake-up-call {
+            text-align: center;
+            margin: 80px 0;
+            font-size: 1.4rem;
+            color: var(--primary-orange);
+            font-weight: 200;
+            letter-spacing: 1px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .chapter-nav {
+            margin-top: 150px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-item {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: 0.4s;
+        }
+
+        .nav-item:hover { color: var(--primary-orange); }
+
+        .fade-in-up {
+            animation: fadeInUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sun-glow"></div>
+
+    <article class="chapter-container fade-in-up">
+        <header class="chapter-header">
+            <span class="chapter-meta">Chương 05</span>
+            <h1>Cơn Tức Giúp Tôi Tỉnh Táo</h1>
+            <div class="divider"></div>
+        </header>
+
+        <div class="chapter-content">
+            <div class="text-block">
+                <p>Tôi đã nghĩ mình sẽ buồn rất lâu. Nhưng điều đến trước nỗi buồn lại là một cảm giác khác: <span class="highlight-anger">Tức.</span></p>
+                <p>Không ồn ào. Không bốc đồng. Mà là một cơn tức âm ỉ, rõ ràng. Tôi tức không phải vì mất một người, mà vì mình đã thật lòng trong một sự mất cân bằng quá lâu.</p>
+            </div>
+
+            <div class="text-block">
+                <p>Tôi giận mình vì đã nhiều lần tự điều chỉnh để giữ yên mọi thứ, vì đã gọi sự lệch vai là “chuyện nhỏ”, và tự thuyết phục mình rằng chỉ cần cố thêm một chút nữa.</p>
+                <p>Cơn tức đó không hướng ra ngoài, nó quay vào trong. <span class="highlight-anger">Tôi giận mình vì đã chấp nhận ít hơn tiêu chuẩn của bản thân.</span> Vì đã im lặng khi cảm xúc bị bỏ qua, và đã tiếp tục ở lại khi lòng tự trọng bắt đầu nhắc nhở.</p>
+            </div>
+
+            <div class="anger-box">
+                "Tôi đã đầu tư vào một mối quan hệ, nhưng lại không đầu tư đủ vào ranh giới của chính mình. Tôi sẵn sàng bao dung, nhưng chưa từng hỏi: ai đang bao dung cho tôi?"
+            </div>
+
+            <div class="text-block">
+                <p>Tôi nhận ra mình đã quá quen với việc làm "người hiểu chuyện", trở thành trụ cột cảm xúc và gọi đó là yêu. </p>
+                <p>Nhưng yêu không có nghĩa là dạy người khác cách đối xử với mình, hay gánh thay phần họ chưa sẵn sàng mang. Cơn tức này không phá hủy tôi, nó <span class="highlight-anger">dựng tôi dậy</span>.</p>
+            </div>
+
+            <div class="wake-up-call">
+                “Tại sao mình cho phép điều đó tiếp diễn?”
+            </div>
+
+            <div class="text-block">
+                <p>Câu hỏi đó thật nghiệt ngã nhưng tỉnh táo. Khi tôi trả lời được, tôi không còn thấy mình là nạn nhân nữa. Tôi thấy mình là người chịu trách nhiệm cho việc đã ở lại quá lâu. Trách nhiệm không có nghĩa là tự trách, nó có nghĩa là tôi <span class="highlight-anger">có quyền thay đổi</span>.</p>
+            </div>
+
+            <div class="text-block" style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 40px;">
+                <p>Cơn tức dần chuyển thành sự tỉnh táo. Tôi hiểu rằng mình không cần chứng minh thêm điều gì, không cần gồng lên để giữ vị trí trong cuộc đời ai đó. Tôi chỉ cần một điều duy nhất:</p>
+                <p class="highlight-anger" style="font-size: 1.1rem; text-align: center; display: block; margin-top: 20px;">
+                    Không bao giờ quay lại phiên bản từng chấp nhận sự mất cân bằng.
+                </p>
+            </div>
+
+            <div class="text-block" style="text-align: right; font-style: italic; color: var(--text-muted); margin-top: 60px;">
+                Tôi sẽ không yêu theo cách đó nữa.<br>
+                Và từ khoảnh khắc ấy, tôi bắt đầu nhìn về phía trước.
+            </div>
+        </div>
+
+        <footer class="chapter-nav">
+            <a href="ch4.html" class="nav-item">← Chương trước</a>
+            <a href="chapters.html" class="nav-item">Mục lục</a>
+            <a href="ch6.html" class="nav-item">Chương tiếp theo →</a>
+        </footer>
+    </article>
+
+    <script>
+        document.addEventListener('mousemove', (e) => {
+            const sun = document.querySelector('.sun-glow');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            sun.style.transform = `translate(${x * 30}px, ${y * 30}px)`;
+        });
+    </script>
+</body>
+</html>

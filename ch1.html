@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chương 1 | Bình Minh Sau Một Người</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&family=Playfair+Display:ital,wght@0,500;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-orange: #ff8c00;
+            --bg-dark: #050505;
+            --text-muted: rgba(255, 255, 255, 0.6);
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: #d1d1d1;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 2.2;
+            overflow-x: hidden;
+        }
+
+        /* Đồng bộ quầng sáng bình minh */
+        .sun-glow {
+            position: fixed;
+            top: -10vh;
+            right: -10vw;
+            width: 70vw;
+            height: 70vw;
+            background: radial-gradient(circle, rgba(255, 140, 0, 0.05) 0%, transparent 70%);
+            z-index: -1;
+            filter: blur(100px);
+            pointer-events: none;
+        }
+
+        .chapter-container {
+            max-width: 700px;
+            margin: 120px auto;
+            padding: 0 25px;
+            position: relative;
+        }
+
+        /* Tiêu đề chương chuẩn hóa */
+        .chapter-header {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .chapter-meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--primary-orange);
+            display: block;
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            color: #fff;
+            line-height: 1.4;
+            font-weight: 500;
+        }
+
+        .divider {
+            width: 30px;
+            height: 1px;
+            background: var(--primary-orange);
+            margin: 40px auto;
+            opacity: 0.6;
+        }
+
+        /* Body văn bản tinh tế */
+        .chapter-content {
+            font-size: 1.05rem;
+            font-weight: 300;
+            letter-spacing: 0.2px;
+        }
+
+        .text-block {
+            margin-bottom: 4rem;
+        }
+
+        p {
+            margin-bottom: 0.8rem;
+        }
+
+        /* Trích dẫn đặc biệt (Dropquote) */
+        .special-quote {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.3rem;
+            color: #fff;
+            margin: 60px 0;
+            padding: 30px;
+            border-left: 1px solid var(--primary-orange);
+            background: rgba(255, 140, 0, 0.02);
+            line-height: 1.6;
+        }
+
+        /* Nhấn mạnh trung tâm (Questions) */
+        .inner-questions {
+            text-align: center;
+            margin: 80px 0;
+            color: var(--primary-orange);
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* Điều hướng phía dưới */
+        .chapter-nav {
+            margin-top: 150px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-item {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: 0.4s;
+        }
+
+        .nav-item:hover {
+            color: var(--primary-orange);
+        }
+
+        .highlight {
+            color: var(--primary-orange);
+            font-weight: 500;
+        }
+
+        /* Animation khi load trang */
+        .fade-in-up {
+            animation: fadeInUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sun-glow"></div>
+
+    <article class="chapter-container fade-in-up">
+        <header class="chapter-header">
+            <span class="chapter-meta">Chương 01</span>
+            <h1>Khi Niềm Tin Bắt Đầu Nhẹ Như Ánh Sáng</h1>
+            <div class="divider"></div>
+        </header>
+
+        <div class="chapter-content">
+            <div class="text-block">
+                <p>Những ngày đầu luôn dịu dàng.</p>
+                <p>Mọi thứ bắt đầu bằng sự tin tưởng rất tự nhiên.</p>
+                <p>Không toan tính. Không đề phòng.</p>
+                <p>Tôi tin rằng chỉ cần mình đủ <span class="highlight">chân thành</span>, mọi thứ sẽ ổn.</p>
+                <p>Tôi tin rằng nếu hai người thật lòng, thì những khác biệt chỉ là chuyện nhỏ.</p>
+                <p>Tôi tin rằng tình yêu, khi xuất phát từ thiện ý, sẽ tự tìm được cách đứng vững.</p>
+            </div>
+
+            <div class="text-block">
+                <p>Niềm tin ấy nhẹ như ánh sáng buổi sớm.</p>
+                <p>Trong trẻo. Không chút hoài nghi.</p>
+                <p>Tôi không bước vào mối quan hệ với tâm thế phòng thủ, không nghĩ đến chuyện hơn thua. Tôi chỉ nghĩ đến việc <span class="highlight">đồng hành</span>.</p>
+            </div>
+
+            <div class="special-quote">
+                "Bao dung không thể thay thế cho sự tương xứng. Và cố gắng từ một phía không thể tạo nên sự cân bằng từ hai phía."
+            </div>
+
+            <div class="text-block">
+                <p>Mọi sự lệch vai đều bắt đầu rất âm thầm.</p>
+                <p>Không ồn ào. Không rõ ràng.</p>
+                <p>Chỉ là một người dần dần bước nhanh hơn, và một người dần dần bước chậm lại.</p>
+                <p>Tôi chọn bỏ qua những tín hiệu ấy. Không phải vì tôi không thấy, mà vì tôi tin rằng trưởng thành là biết nhường nhịn đúng lúc.</p>
+            </div>
+
+            <div class="inner-questions">
+                <p>Tại sao mình luôn là người hiểu?</p>
+                <p>Tại sao mình luôn là người nhường?</p>
+                <p>Tại sao mình luôn là người sửa?</p>
+            </div>
+
+            <div class="text-block">
+                <p>Tôi đã không nhận ra mình đang điều chỉnh nhiều hơn mức cần thiết.</p>
+                <p>Tôi học cách nói nhẹ hơn để tránh xung đột. Học cách chấp nhận những điều khiến mình khó chịu, vì nghĩ rằng “ai cũng có khuyết điểm”.</p>
+                <p>Dần dần, tôi quen với việc trở thành người giữ nhịp. Người làm dịu. Người suy nghĩ trước. Và tôi gọi đó là trưởng thành.</p>
+            </div>
+
+            <div class="text-block" style="border-left: 2px solid rgba(255,140,0,0.1); padding-left: 25px; font-style: italic; color: var(--text-muted);">
+                Chương này không phải về sự đổ vỡ. Nó là về khoảnh khắc tôi bắt đầu nhìn rõ. Nhìn rõ rằng niềm tin của mình là thật, nhưng sự cân bằng thì chưa từng đủ.
+            </div>
+        </div>
+
+        <footer class="chapter-nav">
+            <a href="chapters.html" class="nav-item">← Mục lục</a>
+            <a href="ch2.html" class="nav-item">Chương tiếp theo →</a>
+        </footer>
+    </article>
+
+    <script>
+        // Hiệu ứng di chuyển nhẹ quầng sáng theo chuột để tăng tính tương tác
+        document.addEventListener('mousemove', (e) => {
+            const sun = document.querySelector('.sun-glow');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            sun.style.transform = `translate(${x * 30}px, ${y * 30}px)`;
+        });
+    </article>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chương 4 | Bình Minh Sau Một Người</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&family=Playfair+Display:ital,wght@0,500;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-orange: #ff8c00;
+            --bg-dark: #050505;
+            --text-muted: rgba(255, 255, 255, 0.6);
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: #d1d1d1;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 2.2;
+            overflow-x: hidden;
+        }
+
+        /* Quầng sáng đồng bộ */
+        .sun-glow {
+            position: fixed;
+            top: -10vh;
+            right: -10vw;
+            width: 70vw;
+            height: 70vw;
+            background: radial-gradient(circle, rgba(255, 140, 0, 0.05) 0%, transparent 70%);
+            z-index: -1;
+            filter: blur(100px);
+            pointer-events: none;
+        }
+
+        .chapter-container {
+            max-width: 700px;
+            margin: 120px auto;
+            padding: 0 25px;
+            position: relative;
+        }
+
+        .chapter-header {
+            text-align: center;
+            margin-bottom: 100px;
+            min-height: 180px; /* Giữ không gian cho script đổi tiêu đề */
+        }
+
+        .chapter-meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--primary-orange);
+            display: block;
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            color: #fff;
+            line-height: 1.4;
+            font-weight: 500;
+            transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .divider {
+            width: 30px;
+            height: 1px;
+            background: var(--primary-orange);
+            margin: 40px auto;
+            opacity: 0.6;
+        }
+
+        .chapter-content {
+            font-size: 1.05rem;
+            font-weight: 300;
+        }
+
+        .text-block {
+            margin-bottom: 4rem;
+        }
+
+        p { margin-bottom: 0.8rem; }
+
+        /* Hộp câu hỏi tự vấn đặc trưng chương 4 */
+        .question-box {
+            margin: 60px 0;
+            padding: 40px;
+            border-left: 1px solid var(--primary-orange);
+            background: rgba(255, 140, 0, 0.03);
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--primary-orange);
+            line-height: 1.6;
+        }
+
+        .highlight {
+            color: var(--primary-orange);
+            font-weight: 500;
+        }
+
+        .chapter-nav {
+            margin-top: 150px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-item {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: 0.4s;
+        }
+
+        .nav-item:hover { color: var(--primary-orange); }
+
+        /* Animation classes cho tiêu đề */
+        .fade-out { opacity: 0; transform: translateY(-15px); }
+        .fade-in { opacity: 1; transform: translateY(0); }
+
+        .fade-load {
+            animation: fadeInBody 2s ease-out;
+        }
+
+        @keyframes fadeInBody {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sun-glow"></div>
+
+    <article class="chapter-container fade-load">
+        <header class="chapter-header">
+            <span class="chapter-meta">Chương 04</span>
+            <h1 id="pivotTitle">Khoảnh Khắc Tôi Không Còn Được Chọn</h1>
+            <div class="divider"></div>
+        </header>
+
+        <div class="chapter-content">
+            <div class="text-block">
+                <p>Sự thật không đến bằng tiếng nổ lớn. Nó đến bằng một cảm giác rất rõ: <span class="highlight">mình không còn ở vị trí ưu tiên.</span></p>
+                <p>Không phải bằng lời chia tay kịch tính, không phải bằng một cuộc cãi vã cuối cùng. Mà bằng cách người ta có thể bước về phía khác nhanh hơn tôi tưởng.</p>
+            </div>
+
+            <div class="text-block">
+                <p>Điều làm tôi đau không phải là kết thúc, mà là <strong>tốc độ</strong>. Tôi từng nghĩ những gì mình đã đầu tư đủ sâu để tạo ra một khoảng lặng, một sự chậm lại, một chút tiếc nuối. Nhưng mọi thứ diễn ra quá nhanh.</p>
+                <p>Và trong khoảnh khắc đó, một suy nghĩ xẹt qua: <span class="highlight">“Có phải mình chỉ là một phương án?”</span></p>
+            </div>
+
+            <div class="text-block">
+                <p>Câu hỏi ấy đánh thẳng vào cái tôi. Không ai muốn mình có thể bị thay thế dễ dàng. Tôi bắt đầu nhìn lại toàn bộ hành trình đã qua: những lần cố gắng, nhường nhịn, gánh thay... tất cả bỗng trở nên lặng đi.</p>
+                <p>Không phải vì nó vô nghĩa, mà vì tôi hiểu một điều: Mức độ tôi muốn không đồng nghĩa với mức độ người ta muốn. Khi một người thật sự muốn, họ sẽ tìm cách. <span class="highlight">Khi họ không đủ muốn, họ sẽ tìm lý do.</span></p>
+            </div>
+
+            <div class="text-block">
+                <p>Khoảnh khắc tôi hiểu mình không còn được chọn, tôi không gào lên, không níu kéo. Tôi chỉ lặng. Lặng để nhìn rõ cảm xúc của mình, để nhận ra điều đau nhất là tôi đã vô thức để việc “được chọn” trở thành bằng chứng cho sự xứng đáng của bản thân.</p>
+                <p>Nhưng không được chọn không có nghĩa là không đủ. Chỉ là tôi không còn phù hợp với lựa chọn của họ ở thời điểm đó. Sự khác biệt nằm ở <span class="highlight">nhu cầu</span>, không nằm ở giá trị.</p>
+            </div>
+
+            <div class="question-box">
+                Nếu mình không còn ở trong lựa chọn của họ,<br>
+                thì mình có còn ở trong lựa chọn của chính mình không?
+            </div>
+
+            <div class="text-block">
+                <p>Câu hỏi đó thay đổi mọi thứ. Trọng tâm không còn là “tại sao họ không chọn tôi”, mà là <span class="highlight">“tôi có đang chọn lại chính mình không”</span>.</p>
+            </div>
+
+            <div class="text-block" style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 40px; font-style: italic; color: var(--text-muted);">
+                Chương này không phải về sự thua cuộc. Nó là về sự dừng lại. Dừng để không tiếp tục chạy theo một vị trí đã không còn thuộc về mình, dừng để không đánh đổi thêm lòng tự trọng cho một hy vọng không cân bằng.
+            </div>
+
+            <div class="text-block" style="text-align: center;">
+                <p class="highlight" style="font-size: 1.2rem; letter-spacing: 1px;">Giá trị của tôi thực sự nằm ở đâu?</p>
+            </div>
+        </div>
+
+        <footer class="chapter-nav">
+            <a href="ch3.html" class="nav-item">← Chương trước</a>
+            <a href="chapters.html" class="nav-item">Mục lục </a>
+            <a href="ch5.html" class="nav-item">Chương tiếp theo →</a>
+        </footer>
+    </article>
+
+    <script>
+        // Hiệu ứng Pivot tiêu đề sau 4 giây
+        window.onload = function() {
+            const title = document.getElementById('pivotTitle');
+            setTimeout(() => {
+                title.classList.add('fade-out');
+                setTimeout(() => {
+                    title.textContent = "Tôi Chọn Chính Mình";
+                    title.classList.remove('fade-out');
+                    title.classList.add('fade-in');
+                }, 1000);
+            }, 4000);
+        };
+
+        // Hiệu ứng chuột cho quầng sáng
+        document.addEventListener('mousemove', (e) => {
+            const sun = document.querySelector('.sun-glow');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            sun.style.transform = `translate(${x * 30}px, ${y * 30}px)`;
+        });
+    </script>
+</body>
+</html>

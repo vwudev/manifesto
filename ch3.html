@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chương 3 | Bình Minh Sau Một Người</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&family=Playfair+Display:ital,wght@0,500;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-orange: #ff8c00;
+            --bg-dark: #050505;
+            --text-muted: rgba(255, 255, 255, 0.6);
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: #d1d1d1;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 2.2;
+            overflow-x: hidden;
+        }
+
+        /* Đồng bộ quầng sáng từ các chương trước */
+        .sun-glow {
+            position: fixed;
+            top: -10vh;
+            right: -10vw;
+            width: 70vw;
+            height: 70vw;
+            background: radial-gradient(circle, rgba(255, 140, 0, 0.05) 0%, transparent 70%);
+            z-index: -1;
+            filter: blur(100px);
+            pointer-events: none;
+        }
+
+        .chapter-container {
+            max-width: 700px;
+            margin: 120px auto;
+            padding: 0 25px;
+            position: relative;
+        }
+
+        .chapter-header {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .chapter-meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--primary-orange);
+            display: block;
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            color: #fff;
+            line-height: 1.4;
+            font-weight: 500;
+        }
+
+        .divider {
+            width: 30px;
+            height: 1px;
+            background: var(--primary-orange);
+            margin: 40px auto;
+            opacity: 0.6;
+        }
+
+        .chapter-content {
+            font-size: 1.05rem;
+            font-weight: 300;
+            letter-spacing: 0.2px;
+        }
+
+        .text-block {
+            margin-bottom: 4rem;
+        }
+
+        p {
+            margin-bottom: 0.8rem;
+        }
+
+        /* Khối im lặng (Điểm nhấn chương 3) */
+        .silent-box {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            margin: 80px 0;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255, 140, 0, 0.15);
+            border-bottom: 1px solid rgba(255, 140, 0, 0.15);
+            color: var(--primary-orange);
+            font-style: italic;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+        }
+
+        /* Khối câu hỏi tự vấn */
+        .question-block {
+            margin: 60px 0;
+            border-left: 2px solid var(--primary-orange);
+            padding-left: 30px;
+            background: rgba(255, 140, 0, 0.02);
+            padding-top: 20px;
+            padding-bottom: 20px;
+        }
+
+        .chapter-nav {
+            margin-top: 150px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-item {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: 0.4s;
+        }
+
+        .nav-item:hover {
+            color: var(--primary-orange);
+        }
+
+        .highlight {
+            color: var(--primary-orange);
+            font-weight: 500;
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sun-glow"></div>
+
+    <article class="chapter-container fade-in-up">
+        <header class="chapter-header">
+            <span class="chapter-meta">Chương 03</span>
+            <h1>Giữa Lời Nói Và Hành Động Là Khoảng Cách Im Lặng</h1>
+            <div class="divider"></div>
+        </header>
+
+        <div class="chapter-content">
+            <div class="text-block">
+                <p>Có những lời nói rất đẹp. Những câu “em thương anh”, những lời hứa về tương lai, những cam kết nghe đủ ấm để người ta yên tâm thêm một thời gian.</p>
+                <p>Tôi chọn tin vào điều tốt đẹp khi nó được nói ra bằng cảm xúc. Không phải vì tôi ngây thơ, mà vì tôi muốn trân trọng <span class="highlight">thiện ý</span> của khoảnh khắc đó.</p>
+            </div>
+
+            <div class="text-block">
+                <p>Nhưng rồi tôi bắt đầu nhận ra một sự chênh lệch. Lời nói vẫn vậy, nhưng hành động dần thay đổi. Sự quan tâm không còn tự nhiên, những cuộc trò chuyện không còn sâu, và những lần chủ động không còn đến từ hai phía.</p>
+                <p>Tôi tiếp tục tìm lý do: có thể do bận rộn, áp lực, hay khoảng cách... Tôi tìm lý do thay vì nhìn thẳng vào thực tế. Nhưng thực tế luôn có cách <span class="highlight">tự bộc lộ</span>.</p>
+            </div>
+
+            <div class="silent-box">
+                "Có một khoảng lặng xuất hiện giữa chúng tôi.<br>
+                Không ồn ào. Không cãi vã.<br>
+                Chỉ là sự im lặng kéo dài hơn bình thường."
+            </div>
+
+            <div class="text-block">
+                <p>Tôi cảm nhận được sự chậm lại trong cách người ta trả lời, sự hời hợt trong cách lắng nghe. Điều khiến tôi đau lòng nhất không phải là sự thay đổi, mà là cảm giác mình là người duy nhất đang <span class="highlight">cố giữ nhịp</span>.</p>
+                <p>Cảm xúc hiếm khi biến mất trong một ngày. Nó rút đi từ từ. Người ta không rời đi ngay lập tức, họ rời đi trong cách họ <span class="highlight">ngừng đầu tư</span>.</p>
+            </div>
+
+            <div class="question-block">
+                <p>Nếu tôi ngừng nhắn trước, điều gì sẽ xảy ra?</p>
+                <p style="color: var(--primary-orange); font-style: italic;">Nếu tôi không còn chủ động giữ cuộc trò chuyện, liệu nó có còn tồn tại?</p>
+            </div>
+
+            <div class="text-block">
+                <p>Câu trả lời không đến bằng lời, nó đến bằng <strong>sự im lặng</strong>. Khoảng cách giữa lời nói và hành động ngày càng rõ, và tôi không thể tiếp tục gọi nó là “do mình suy nghĩ nhiều”.</p>
+                <p>Tôi hiểu rằng mình không thể ép ai đó yêu bằng nỗ lực của riêng mình. Khi một người bắt đầu rút lại sự đầu tư, mọi sự cố gắng từ phía còn lại chỉ là cách kéo dài một điều không thể tránh khỏi.</p>
+            </div>
+
+            <div class="text-block" style="border-left: 2px solid rgba(255,140,0,0.1); padding-left: 25px; font-style: italic; color: var(--text-muted);">
+                Chương này không phải là khoảnh khắc chia tay. Nó là khoảnh khắc tôi không còn tự lừa mình. Tôi bắt đầu nhìn mọi thứ bằng hành động thay vì lời hứa, nhìn vào mức độ người ta sẵn sàng bước về phía mình.
+            </div>
+
+            <div class="text-block" style="text-align: center; margin-top: 60px;">
+                <p class="highlight">Nếu tình yêu cần quá nhiều nỗ lực từ một phía để duy trì, <br>thì nó còn là tình yêu cân bằng không?</p>
+            </div>
+        </div>
+
+        <footer class="chapter-nav">
+            <a href="ch2.html" class="nav-item">← Chương trước</a>
+            <a href="chapters.html" class="nav-item">Mục lục</a>
+            <a href="ch4.html" class="nav-item">Chương tiếp theo →</a>
+        </footer>
+    </article>
+
+    <script>
+        document.addEventListener('mousemove', (e) => {
+            const sun = document.querySelector('.sun-glow');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            sun.style.transform = `translate(${x * 30}px, ${y * 30}px)`;
+        });
+    </script>
+</body>
+</html>

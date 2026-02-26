@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chương 2 | Bình Minh Sau Một Người</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&family=Playfair+Display:ital,wght@0,500;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-orange: #ff8c00;
+            --bg-dark: #050505;
+            --text-muted: rgba(255, 255, 255, 0.6);
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: #d1d1d1;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 2.2;
+            overflow-x: hidden;
+        }
+
+        /* Đồng bộ quầng sáng bình minh từ Chương 1 */
+        .sun-glow {
+            position: fixed;
+            top: -10vh;
+            right: -10vw;
+            width: 70vw;
+            height: 70vw;
+            background: radial-gradient(circle, rgba(255, 140, 0, 0.05) 0%, transparent 70%);
+            z-index: -1;
+            filter: blur(100px);
+            pointer-events: none;
+        }
+
+        .chapter-container {
+            max-width: 700px;
+            margin: 120px auto;
+            padding: 0 25px;
+            position: relative;
+        }
+
+        .chapter-header {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .chapter-meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--primary-orange);
+            display: block;
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            color: #fff;
+            line-height: 1.4;
+            font-weight: 500;
+        }
+
+        .divider {
+            width: 30px;
+            height: 1px;
+            background: var(--primary-orange);
+            margin: 40px auto;
+            opacity: 0.6;
+        }
+
+        .chapter-content {
+            font-size: 1.05rem;
+            font-weight: 300;
+            letter-spacing: 0.2px;
+        }
+
+        .text-block {
+            margin-bottom: 4rem;
+        }
+
+        p {
+            margin-bottom: 0.8rem;
+        }
+
+        /* Trích dẫn lớn */
+        .special-quote {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.3rem;
+            color: #fff;
+            margin: 60px 0;
+            padding: 30px;
+            border-left: 1px solid var(--primary-orange);
+            background: rgba(255, 140, 0, 0.02);
+            line-height: 1.6;
+        }
+
+        /* Nhóm câu hỏi tự vấn */
+        .inner-questions {
+            text-align: center;
+            margin: 80px 0;
+            color: var(--primary-orange);
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* Thẻ nhấn mạnh cuối chương */
+        .note-highlight {
+            background: rgba(255, 140, 0, 0.03);
+            padding: 40px;
+            border-right: 2px solid var(--primary-orange);
+            margin: 60px 0;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .chapter-nav {
+            margin-top: 150px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-item {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: 0.4s;
+        }
+
+        .nav-item:hover {
+            color: var(--primary-orange);
+        }
+
+        .highlight {
+            color: var(--primary-orange);
+            font-weight: 500;
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sun-glow"></div>
+
+    <article class="chapter-container fade-in-up">
+        <header class="chapter-header">
+            <span class="chapter-meta">Chương 02</span>
+            <h1>Người Ở Lại Quá Lâu Trong Sự Mất Cân Bằng</h1>
+            <div class="divider"></div>
+        </header>
+
+        <div class="chapter-content">
+            <div class="text-block">
+                <p>Sự lệch vai không xảy ra trong một ngày. Nó lớn dần trong những điều tưởng như rất nhỏ.</p>
+                <p>Một lần tôi nhường. Một lần tôi im lặng. Một lần tôi tự điều chỉnh cảm xúc trước khi nói ra suy nghĩ thật của mình.</p>
+            </div>
+
+            <div class="special-quote">
+                “Tôi đã biết có gì đó sai. Nhưng tôi chọn im lặng. Vì nếu nói ra, tôi sợ nó sẽ thành sự thật.”
+            </div>
+
+            <div class="text-block">
+                <p>Tôi bắt đầu gánh nhiều hơn mà không gọi tên nó. Tôi chủ động nhiều hơn, suy nghĩ nhiều hơn, phân tích vấn đề trước khi nó kịp trở thành mâu thuẫn.</p>
+                <p>Tôi tin rằng đó là trách nhiệm của một người <span class="highlight">trưởng thành</span>. Trưởng thành là không để cái tôi lấn át, là biết nhường nhịn đúng lúc, là đặt sự ổn định lên trên cảm xúc cá nhân.</p>
+            </div>
+
+            <div class="inner-questions">
+                <p>Nhưng có một ranh giới rất mong manh giữa trưởng thành và chịu đựng.</p>
+                <p>Và tôi đã bước qua ranh giới đó lúc nào không hay.</p>
+            </div>
+
+            <div class="text-block">
+                <p>Tôi quen với việc mình là người giữ cho mọi thứ không đổ. Nếu có hiểu lầm, tôi giải thích. Nếu có khoảng cách, tôi lấp đầy. Nếu có im lặng, tôi là người phá vỡ trước.</p>
+                <p>Tôi không đếm những lần mình làm vậy, vì tôi nghĩ yêu không phải là phép toán. Nhưng sự thật là, khi một người luôn phải chủ động giữ lửa, thì ngọn lửa ấy đã không còn <span class="highlight">tự nhiên</span>.</p>
+            </div>
+
+            <div class="text-block">
+                <p>Có những tối tôi cảm thấy mệt. Không phải mệt vì xung đột, mà mệt vì phải luôn mạnh hơn cảm xúc thật của mình.</p>
+                <p>Tôi đã ở lại quá lâu vì hy vọng. Hy vọng sự kiên nhẫn sẽ được hiểu, nỗ lực sẽ được đáp lại. Nhưng thời gian không tự sửa những điều mà cả hai không cùng sửa.</p>
+            </div>
+
+            <div class="note-highlight">
+                <p style="color: #fff; font-size: 1.15rem; margin-bottom: 10px;">Nếu một ngày tôi cũng im lặng,</p>
+                <p style="color: var(--primary-orange);">liệu có ai bước về phía tôi không?</p>
+            </div>
+
+            <div class="text-block">
+                <p>Ở lại không sai. Ở lại vì còn tình cảm không sai. <span class="highlight">Sai là khi ta ở lại dù lòng tự trọng bắt đầu lên tiếng.</span></p>
+                <p>Điều đáng sợ nhất không phải là mất đi người kia, mà là tôi bắt đầu quen với việc yêu trong thế lệch. Chấp nhận ít hơn mình xứng đáng, miễn là mối quan hệ còn tồn tại. Tôi tưởng mình đang bảo vệ tình yêu, nhưng thật ra, tôi đang <span class="highlight">bỏ quên chính mình</span>.</p>
+            </div>
+
+            <div class="text-block" style="border-left: 2px solid rgba(255,140,0,0.1); padding-left: 25px; font-style: italic; color: var(--text-muted);">
+                Chương này để thừa nhận rằng: cố gắng chỉ có ý nghĩa khi nó được đặt đúng chỗ. Nếu một người phải gồng quá lâu để giữ một mối quan hệ, thì có lẽ nó đã không còn dành cho họ nữa.
+            </div>
+        </div>
+
+        <footer class="chapter-nav">
+            <a href="ch1.html" class="nav-item">← Chương trước</a>
+            <a href="chapters.html" class="nav-item">Mục lục</a>
+            <a href="ch3.html" class="nav-item">Chương tiếp theo →</a>
+        </footer>
+    </article>
+
+    <script>
+        document.addEventListener('mousemove', (e) => {
+            const sun = document.querySelector('.sun-glow');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            sun.style.transform = `translate(${x * 30}px, ${y * 30}px)`;
+        });
+    </script>
+</body>
+</html>

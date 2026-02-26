@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chương 6 | Bình Minh Sau Một Người</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&family=Playfair+Display:ital,wght@0,500;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-orange: #ff8c00;
+            --bg-dark: #050505;
+            --text-muted: rgba(255, 255, 255, 0.6);
+            --card-bg: rgba(255, 255, 255, 0.03);
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: #d1d1d1;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 2.2;
+            overflow-x: hidden;
+        }
+
+        .sun-glow {
+            position: fixed;
+            top: -10vh;
+            right: -10vw;
+            width: 70vw;
+            height: 70vw;
+            background: radial-gradient(circle, rgba(255, 140, 0, 0.05) 0%, transparent 70%);
+            z-index: -1;
+            filter: blur(100px);
+            pointer-events: none;
+        }
+
+        .chapter-container {
+            max-width: 700px;
+            margin: 120px auto;
+            padding: 0 25px;
+            position: relative;
+        }
+
+        .chapter-header {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .chapter-meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--primary-orange);
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            color: #fff;
+            line-height: 1.4;
+            font-weight: 500;
+        }
+
+        .divider {
+            width: 30px;
+            height: 1px;
+            background: var(--primary-orange);
+            margin: 40px auto;
+            opacity: 0.6;
+        }
+
+        .chapter-content {
+            font-size: 1.05rem;
+            font-weight: 300;
+        }
+
+        .text-block {
+            margin-bottom: 4rem;
+        }
+
+        p { margin-bottom: 0.8rem; }
+
+        /* Status Box - Khoảng lặng tĩnh tại */
+        .status-box {
+            margin: 60px 0;
+            padding: 40px;
+            border: 1px dashed rgba(255, 140, 0, 0.3);
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.15rem;
+            color: var(--primary-orange);
+            background: rgba(255, 140, 0, 0.01);
+        }
+
+        /* Upgrade Card - Thể hiện sự kỷ luật và nâng cấp */
+        .upgrade-card {
+            background: var(--card-bg);
+            border-radius: 4px;
+            padding: 40px;
+            margin: 60px 0;
+            border-left: 2px solid var(--primary-orange);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .upgrade-card::before {
+            content: "UPGRADE";
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            font-size: 4rem;
+            font-weight: 900;
+            color: rgba(255, 140, 0, 0.03);
+            letter-spacing: 5px;
+        }
+
+        .upgrade-title {
+            color: var(--primary-orange);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            display: block;
+            font-weight: 600;
+        }
+
+        .highlight {
+            color: var(--primary-orange);
+            font-weight: 500;
+        }
+
+        .chapter-nav {
+            margin-top: 150px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-item {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: 0.4s;
+        }
+
+        .nav-item:hover { color: var(--primary-orange); }
+
+        .fade-in-up {
+            animation: fadeInUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sun-glow"></div>
+
+    <article class="chapter-container fade-in-up">
+        <header class="chapter-header">
+            <span class="chapter-meta">Chương 06</span>
+            <h1>Tôi Ngừng Chứng Minh, Tôi Bắt Đầu Nâng Cấp</h1>
+            <div class="divider"></div>
+        </header>
+
+        <div class="chapter-content">
+            <div class="text-block">
+                <p>Sau cơn tức là một khoảng lặng rất khác. Không còn thôi thúc nhắn tin, không còn suy nghĩ xem họ đang làm gì, cũng không còn tưởng tượng về một cuộc quay lại.</p>
+                <p>Tôi mệt với việc phải chứng minh mình đủ tốt, đủ trưởng thành, đủ xứng đáng để được chọn. Và rồi tôi nhận ra: <span class="highlight">Người có giá trị thật sự không sống trong chế độ thi tuyển.</span></p>
+            </div>
+
+            <div class="status-box">
+                "Tôi quyết định ngừng chứng minh.<br>
+                Không phải bằng cách nói ra.<br>
+                Mà bằng cách thay đổi cách mình sống."
+            </div>
+
+            <div class="text-block">
+                <p>Tôi thiết lập lại giới hạn. Tôi không còn im lặng khi điều gì đó làm mình khó chịu, không tự hạ tiêu chuẩn chỉ để tránh mất ai đó. Giới hạn không làm tôi khô khan, nó làm tôi <span class="highlight">rõ ràng</span>.</p>
+                <p>Khi rõ ràng, tôi có nhiều năng lượng hơn cho chính mình. Tôi quay về với những thứ từng bị xếp sau: <strong>Sức khỏe. Kỷ luật. Công việc. Tư duy.</strong></p>
+            </div>
+
+            <div class="upgrade-card">
+                <span class="upgrade-title">Nguyên tắc nâng cấp</span>
+                <p>Phiên bản từng chấp nhận sự lệch vai không thể bước vào một mối quan hệ cân bằng. Nếu tôi muốn điều tốt hơn, tôi phải trở thành người không còn chấp nhận ít hơn.</p>
+                <p style="font-style: italic; font-size: 0.95rem; margin-top: 15px; color: var(--text-muted);">
+                    Nâng cấp không phải để ai đó quay lại. Nó là để bản thân không bao giờ quay lại điểm cũ.
+                </p>
+            </div>
+
+            <div class="text-block">
+                <p>Tôi rèn sự điềm tĩnh thay vì phản ứng, rèn kỷ luật thay vì phụ thuộc cảm xúc. Dần dần, tôi không còn thấy mình “bị bỏ”. Tôi thấy mình đang được <span class="highlight">tái cấu trúc</span>.</p>
+                <p>Tái cấu trúc cách yêu, cách đặt giá trị bản thân, và cách chọn người đồng hành. Khi không còn sống để được chọn, tôi trở nên tự do hơn bao giờ hết.</p>
+            </div>
+
+            <div class="text-block" style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 40px; text-align: center;">
+                <p>Tôi không còn tìm kiếm bằng chứng rằng mình "đủ".</p>
+                <p class="highlight" style="font-size: 1.2rem;">Tôi biết mình đang tiến lên.</p>
+            </div>
+
+            <div class="text-block" style="font-style: italic; color: var(--text-muted); margin-top: 40px;">
+                Những buổi sáng tập luyện. Những giờ làm việc tập trung. Những lần từ chối điều không phù hợp. Không ai vỗ tay cho những điều đó, nhưng tôi biết mình đang thay đổi.
+            </div>
+        </div>
+
+        <footer class="chapter-nav">
+            <a href="ch5.html" class="nav-item">← Chương trước</a>
+            <a href="chapters.html" class="nav-item">Mục lục</a>
+            <a href="ch7.html" class="nav-item">Chương tiếp theo →</a>
+        </footer>
+    </article>
+
+    <script>
+        document.addEventListener('mousemove', (e) => {
+            const sun = document.querySelector('.sun-glow');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            sun.style.transform = `translate(${x * 30}px, ${y * 30}px)`;
+        });
+    </script>
+</body>
+</html>

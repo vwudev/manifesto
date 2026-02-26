@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chương Kết | Bình Minh Sau Một Người</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&family=Playfair+Display:ital,wght@0,500;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-orange: #ff8c00;
+            --dawn-glow: rgba(255, 140, 0, 0.15);
+            --bg-dark: #050505;
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: #d1d1d1;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 2.2;
+            overflow-x: hidden;
+            animation: dawnBackground 6s ease-in-out forwards;
+        }
+
+        @keyframes dawnBackground {
+            0% { background-color: #050505; }
+            100% { background-color: #0a0805; }
+        }
+
+        /* Hiệu ứng mặt trời mọc */
+        .sun-sphere {
+            position: fixed;
+            bottom: -150px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 140, 0, 0.25) 0%, rgba(255, 140, 0, 0.05) 50%, transparent 70%);
+            border-radius: 50%;
+            z-index: -1;
+            filter: blur(60px);
+            animation: sunRise 4s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+        }
+
+        @keyframes sunRise {
+            0% { bottom: -250px; opacity: 0; }
+            100% { bottom: -120px; opacity: 1; }
+        }
+
+        .chapter-container {
+            max-width: 750px;
+            margin: 100px auto;
+            padding: 80px 40px;
+            background: rgba(255, 255, 255, 0.01);
+            backdrop-filter: blur(15px);
+            border-radius: 40px;
+            border: 1px solid rgba(255, 140, 0, 0.15);
+            box-shadow: 0 30px 100px rgba(0,0,0,0.8);
+            position: relative;
+        }
+
+        .shining-text {
+            background: linear-gradient(90deg, #fff, var(--primary-orange), #fff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 4s linear infinite;
+        }
+
+        @keyframes shine { to { background-position: 200% center; } }
+
+        .quote-block {
+            margin: 80px 0;
+            padding: 60px 20px;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.4rem;
+            color: #fff;
+            border-top: 1px solid rgba(255, 140, 0, 0.2);
+            border-bottom: 1px solid rgba(255, 140, 0, 0.2);
+            background: linear-gradient(90deg, transparent, rgba(255, 140, 0, 0.03), transparent);
+        }
+
+        .final-callout {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 6vw, 3.2rem);
+            color: var(--primary-orange);
+            margin: 10px 0;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 2s ease-out forwards;
+            animation-delay: 1.5s;
+        }
+
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+
+        /* Nút bức thư & Trang chủ */
+        .btn-letter {
+            background: transparent;
+            border: 1px solid var(--primary-orange);
+            color: var(--primary-orange);
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            transition: 0.5s;
+            margin-bottom: 20px;
+        }
+
+        .btn-letter:hover {
+            background: var(--primary-orange);
+            color: #000;
+            box-shadow: 0 0 30px rgba(255, 140, 0, 0.4);
+        }
+
+        .nav-home-link {
+            display: block;
+            color: rgba(255, 255, 255, 0.4);
+            text-decoration: none;
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+
+        .nav-home-link:hover { color: #fff; }
+
+        /* Overlay Bức thư */
+        .letter-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.96);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            backdrop-filter: blur(15px);
+        }
+
+        .letter-content {
+            max-width: 600px;
+            padding: 50px;
+            background: #0a0a0a;
+            border: 1px solid rgba(255, 140, 0, 0.3);
+            border-radius: 30px;
+            position: relative;
+        }
+
+        .close-letter {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-size: 1.5rem;
+            color: var(--primary-orange);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sun-sphere"></div>
+
+    <article class="chapter-container">
+        <header class="chapter-header text-center" style="margin-bottom: 80px;">
+            <span class="chapter-meta" style="letter-spacing: 8px; font-size: 0.7rem;">Hành trình hoàn tất</span>
+            <h1 class="shining-text">Bình Minh Không Cần Ai Công Nhận</h1>
+            <div style="width: 50px; height: 1px; background: var(--primary-orange); margin: 30px auto;"></div>
+        </header>
+
+        <div class="chapter-content">
+            <div class="text-block">
+                <p>Tôi từng nghĩ bình minh là khoảnh khắc mọi thứ trở lại như cũ. Rằng sẽ có một ngày tôi không còn đau, không còn nhớ, không còn bị chạm vào bởi những điều đã qua.</p>
+                <p>Nhưng bình minh không đến như vậy. Nó không xóa ký ức, không làm quá khứ biến mất. Nó chỉ làm tôi nhìn quá khứ bằng một <span style="color: #fff; text-shadow: 0 0 10px var(--primary-orange);">ánh sáng rực rỡ hơn.</span></p>
+            </div>
+
+            <div class="quote-block">
+                “Bình minh đến vào một buổi sáng rất bình thường.<br>
+                Tôi thức dậy và nhận ra mình không còn muốn chứng minh điều gì nữa.”
+            </div>
+
+            <div class="text-block">
+                <p>Tôi hiểu rằng giá trị không phải thứ để phô bày. Nó là thứ được xây dựng mỗi ngày trong kỷ luật và sự tự trọng. Tôi không cần ai công nhận bình minh của mình, vì ánh sáng không cần khán giả để tỏa sáng.</p>
+            </div>
+
+            <div class="text-block text-center" style="margin-top: 80px;">
+                <div class="final-callout">Tôi không cần được chọn.</div>
+                <div class="final-callout" style="animation-delay: 2.5s; font-weight: 600;">Tôi chọn chính mình.</div>
+                
+                <p style="margin-top: 40px; font-style: italic; opacity: 0.6;">“Tôi không mất ai cả — tôi chỉ tìm lại chính mình.”</p>
+            </div>
+
+            <div class="final-actions text-center" style="margin-top: 100px;">
+                <button class="btn-letter" onclick="openLetter()">Mở bức thư cho bạn</button>
+                <a href="index.html" class="nav-home-link">← QUAY LẠI TRANG CHỦ</a>
+            </div>
+        </div>
+    </article>
+
+    <div id="letterOverlay" class="letter-overlay" onclick="closeLetter()">
+        <div class="letter-content" onclick="event.stopPropagation()">
+            <span class="close-letter" onclick="closeLetter()">&times;</span>
+            <div id="typewriter-text" style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.1rem; line-height: 2;"></div>
+        </div>
+    </div>
+
+    <script>
+        // Hiệu ứng cuộn trang
+        window.addEventListener('scroll', () => {
+            const scrollPercent = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
+            const sun = document.querySelector('.sun-sphere');
+            sun.style.bottom = `${-120 + (scrollPercent * 150)}px`;
+            sun.style.opacity = 0.6 + (scrollPercent * 0.4);
+        });
+
+        const letterMsg = "Gửi bạn thân mến, <br><br>\
+Cảm ơn bạn vì đã dũng cảm đi cùng mình đến chương này của đời mình. Nếu lòng bạn đang rạn nứt, hãy nhớ một điều đơn giản nhưng chắc chắn: bình minh luôn trở lại. Đừng ép mình phải chóng lành — cho phép bản thân thời gian để buồn, để phục hồi, để nhỏ lại trước khi lớn lên lại. <br><br>\
+Bạn không cần tỏa sáng theo tiêu chuẩn của ai cả; chỉ cần tỏa sáng theo cách của riêng mình, từng chút một, kể cả khi không có ai đứng nhìn. Giữ những điều nhỏ bé giúp bạn đứng vững — một tách trà, một cuốn sách, một cuộc gọi với người thân — vì từng bước nhỏ đều là tiến bộ. Thế giới còn rộng và tương lai vẫn đang chờ phiên bản tốt nhất của bạn. <br><br>\
+Giữ bình yên trong tim, kiên nhẫn với chính mình, và tin rằng dù bão có mạnh đến đâu thì nó cũng sẽ qua. Chúc bạn bình an.";
+
+        function openLetter() {
+            document.getElementById('letterOverlay').style.display = 'flex';
+            let i = 0;
+            const container = document.getElementById('typewriter-text');
+            container.innerHTML = "";
+            function type() {
+                if (i < letterMsg.length) {
+                    if (letterMsg.substring(i, i+4) === "<br>") { container.innerHTML += "<br>"; i+=4; }
+                    else { container.innerHTML += letterMsg.charAt(i); i++; }
+                    setTimeout(type, 35);
+                }
+            }
+            type();
+        }
+
+        function closeLetter() { document.getElementById('letterOverlay').style.display = 'none'; }
+    </script>
+</body>
+</html>
